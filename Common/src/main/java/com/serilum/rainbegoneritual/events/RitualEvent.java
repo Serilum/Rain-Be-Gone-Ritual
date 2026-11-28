@@ -2,7 +2,9 @@ package com.serilum.rainbegoneritual.events;
 
 import com.mojang.datafixers.util.Pair;
 import com.natamus.collective.functions.WorldFunctions;
+import com.serilum.rainbegoneritual.util.Util;
 import net.minecraft.core.BlockPos;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.damagesource.DamageTypes;
@@ -13,7 +15,6 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.level.Explosion;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.*;
-import net.minecraft.world.level.storage.LevelData;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
 
@@ -70,8 +71,7 @@ public class RitualEvent {
 				level.setBlockAndUpdate(firepos, Blocks.AIR.defaultBlockState());
 				level.setBlockAndUpdate(pos, Blocks.AIR.defaultBlockState());
 				
-				LevelData info = level.getLevelData();
-				info.setRaining(false);
+				Util.clearWeather((ServerLevel)level);
 			}
 		}
 		

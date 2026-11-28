@@ -2,6 +2,7 @@ package com.serilum.rainbegoneritual;
 
 import com.natamus.collective.check.RegisterMod;
 import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.rainbegoneritual.forge.config.IntegrateForgeConfig;
 import com.serilum.rainbegoneritual.forge.events.ForgeRitualEvent;
 import com.serilum.rainbegoneritual.util.Reference;
 import net.minecraftforge.eventbus.api.bus.BusGroup;
@@ -22,6 +23,8 @@ public class ModForge {
 
 		setGlobalConstants();
 		ModCommon.init();
+
+		IntegrateForgeConfig.registerScreen(modLoadingContext);
 
 		RegisterMod.register(Reference.NAME, Reference.MOD_ID, Reference.VERSION, Reference.ACCEPTED_VERSIONS);
 	}

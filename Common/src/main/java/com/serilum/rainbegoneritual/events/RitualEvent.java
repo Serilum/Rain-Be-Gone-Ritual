@@ -1,7 +1,7 @@
 package com.serilum.rainbegoneritual.events;
 
 import com.mojang.datafixers.util.Pair;
-import com.natamus.collective.functions.WorldFunctions;
+import com.serilum.collective.functions.WorldFunctions;
 import com.serilum.rainbegoneritual.util.Util;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;

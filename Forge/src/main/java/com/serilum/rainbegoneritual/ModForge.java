@@ -1,7 +1,7 @@
 package com.serilum.rainbegoneritual;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.rainbegoneritual.forge.config.IntegrateForgeConfig;
 import com.serilum.rainbegoneritual.forge.events.ForgeRitualEvent;
 import com.serilum.rainbegoneritual.util.Reference;

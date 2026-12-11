@@ -1,7 +1,7 @@
 package com.serilum.rainbegoneritual;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.rainbegoneritual.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.rainbegoneritual.neoforge.events.NeoForgeRitualEvent;
 import com.serilum.rainbegoneritual.util.Reference;

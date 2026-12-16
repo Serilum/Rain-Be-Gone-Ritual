@@ -6,7 +6,7 @@ logoFile="icon.png"
 
 [[mods]]
 modId="rainbegoneritual"
-version="4.0"
+version="4.1"
 displayName="Rain Be Gone Ritual"
 displayURL="https://serilum.com/mod/rain-be-gone-ritual"
 authors="Serilum"
@@ -23,7 +23,7 @@ If you would like to contribute too, check out https://serilum.com/donate Apprec
     modId="collective"
     type="required"
     mandatory=true
-    versionRange="[8.88,)"
+    versionRange="[9.1,)"
     ordering="NONE"
     side="BOTH"
 

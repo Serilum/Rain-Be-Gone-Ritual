@@ -1,6 +1,7 @@
 package com.serilum.rainbegoneritual.events;
 
 import com.mojang.datafixers.util.Pair;
+import com.natamus.collective.functions.BlockPosFunctions;
 import com.natamus.collective.functions.WorldFunctions;
 import com.serilum.rainbegoneritual.util.Util;
 import net.minecraft.core.BlockPos;
@@ -93,7 +94,6 @@ public class RitualEvent {
 		
 		if (source.is(DamageTypes.EXPLOSION)) {
 			Player player = (Player)entity;
-			BlockPos ppos = player.blockPosition();
 			
 			Date now = new Date();
 			Date lastdate = lastritual.getFirst();
@@ -104,7 +104,7 @@ public class RitualEvent {
 			}
 			
 			BlockPos ritualpos = lastritual.getSecond();
-			if (ppos.closerThan(ritualpos, 10.0)) {
+			if (BlockPosFunctions.withinDistance(player, ritualpos, 10.0)) {
 				return 0.0F;
 			}
 		}

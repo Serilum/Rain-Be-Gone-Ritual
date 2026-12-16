@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "rainbegoneritual",
-  "version": "4.0",
+  "version": "4.1",
 
   "name": "Rain Be Gone Ritual",
   "description": "Adds the ability to stop the rain with a multi-block structure ritual.",
@@ -23,7 +23,7 @@
     "fabric": "*",
     "minecraft": ">=1.21",
     "java": ">=21",
-    "collective": ">=8.88"
+    "collective": ">=9.1"
   },
 
   "custom": {
